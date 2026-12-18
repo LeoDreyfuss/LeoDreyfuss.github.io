@@ -1,4 +1,758 @@
-﻿VERSION 30 CHANGELOG
+﻿VERSION 31 CHANGELOG
+====================
+
+
+Mox Roselite removed.
+Mox Amethyst removed.
+Mox Obsidian removed.
+Mox Topaz removed.
+Mox Turquoise removed.
+
+Time Dilate
+cost: {3}{U}{U} => {2}{U}{U}
+
+Hogaak, the Unending
+rules_text: Delve [i](Each card you exile from your graveyard while casting this spell pays for {1}.)[/i]
+Trample, deathtouch
+Whenever Hogaak leaves your graveyard, you may put it onto the battlefield. => Delve [i](Each card you exile from your graveyard while casting this spell pays for {1}.)[/i]
+Trample, deathtouch
+Whenever Hogaak or another permanent leaves your graveyard, you may put it onto the battlefield tapped.
+
+Prayer to Sveylun
+cost: {2}{U}{U} => {1}{U}{U}
+
+Mox Charcoal
+rules_text: This artifact enters tapped.
+{T}: Add {B} or {R}. => This artifact enters tapped.
+{T}: Add {B} or {G}.
+
+Mox Quartz
+
+Mox Tourmaline
+
+Dredge the Depths
+
+From the Grave
+
+Phyrexian Gladiator
+
+Fomori Rallier
+
+Simian Spirit Guide
+
+Elvish Spirit Guide
+
+Merrow Spirit Guide
+
+Skeletal Spirit Guide
+
+Angelic Spirit Guide
+
+Birgi's Harbinger
+
+Polymorphist's Caravan
+
+Immutable Plans
+
+Stormclaw Warsinger
+
+Dark Blessing
+
+Skotha, Titan of Eternal Dark
+
+Griselbrand, Unsealed
+
+Stormbrain
+
+Ulamog's Wake
+
+Blind Echoes
+
+Mark of Oblivion
+
+Mage-Ring Guard
+
+Stone Guardian
+
+World Ooze's Trail
+
+Return to Flesh
+
+Sylvan Guardian
+
+Consulate Informant
+
+Windswept Heath
+
+Polluted Delta
+
+Misty Rainforest
+
+Scalding Tarn
+
+Arid Mesa
+
+Bloodstained Mire
+
+Flooded Strand
+
+Marsh Flats
+
+Wooded Foothills
+
+Verdant Catacombs
+
+Shell Shock
+
+Manachaser
+
+Etherium Forger
+
+Storm Strike
+
+Verdant Overflow
+
+Wild Ritual
+
+Bloodrage
+
+Sanctum of Eternity
+
+Living Leyline
+
+Dismember
+
+Prohibit
+rules_text: Counter target noncreature spell unless its controller pays {2}. => Counter target noncreature spell unless its controller pays {3}.
+
+Engulf
+
+Corrode
+
+Banish
+
+Muldrotha, Rotbloom
+
+Avishkari Gearsmith
+
+Rotting Baloth
+
+Dig for Answers
+
+Karn, Father of Machines
+
+Forced Prayer
+
+Ring of Stars
+
+Thran Dragon Engine
+
+Monoist Mutilator
+
+Bloodsoaked Lotus
+
+Immersturm Conqueror
+
+Nyxbloom Sapling
+
+Black Lotus
+
+Mind Accelerant
+rules_text: Draw a card, if you've cast another spell this turn, draw three cards instead. => Draw a card, if you've cast another noncreature spell this turn, draw three cards instead.
+
+Voltaic Gambit
+
+Neverending Windfall
+
+Violent Twister
+rules_text: Each player exiles their hand and graveyard, then draws seven cards, then exile this spell. => Each player exiles their hand and graveyard, then draws seven cards.
+
+Precognize
+
+Divine Respondent
+
+Xerex Paragon
+
+Shards of Alara
+
+Improper Burial
+
+Kappa Artillerist
+
+The Spirit Gem
+
+Zur's Attendant
+
+Remnant of Titania
+
+Marit Lage's Prison
+
+Geth's Expertise
+
+Rune Blesser
+
+Razia, Boros Parun
+
+Brisela, Twisted Savior
+
+Liesa, Wish Granter
+
+Koma, Compleated
+
+Jori En, Relic Hunter
+
+Karametra, Bloom Regent
+
+Winter, Slave to Valgavoth
+
+Akul, the Scourge
+
+Ulasht, Writhing Hybrid
+
+Llanowar Dryad
+
+Grove Tender
+
+Bury
+
+Setessan Nyxweaver
+
+Fear of Losing Control
+
+Nyx, Pantheon of Gods
+
+Maha's Nest
+
+Strixhaven, School of Mages
+
+Evendo, Terraformed
+
+Immersturm, the Ragelands
+
+Yavimaya Elves
+
+Wickerfolk Tiller
+
+Final Charge
+
+Riveteer's Beatdown
+
+Ritual of Unmaking
+
+Mana Harvester
+
+Green Sun's Avatar
+
+Red Sun's Avatar
+
+Blue Sun's Avatar
+
+White Sun's Avatar
+
+Black Sun's Avatar
+
+Self-Duplicator
+
+Gelatinous Armor
+
+Extraplanar Surveyor
+
+Chaotic Elemental Blast
+
+Swarm of Voidflies
+rules_text: Flying, deathtouch, devoid [i](This card has no color.)[/i]
+Ingest [i](Whenever this creature deals combat damage to a player, that player exiles the top card of their library.)[/i]
+When this creature enters, create a token that's a copy of it for each nonland card you own in exile. => Flying, deathtouch, devoid [i](This card has no color.)[/i]
+Ingest [i](Whenever this creature deals combat damage to a player, that player exiles the top card of their library.)[/i]
+When you cast this spell, copy it for each nonland card you own in exile.
+
+Dryad Arbor
+
+Jasconian Isle
+
+Reed Strider
+
+Marsh Fiend
+
+Volcanic Remnant
+
+Spectral Forgemaster
+
+Temporal Tempest
+
+Door to Duskmourn
+
+Trostani's Advocate
+
+Arbor Awakener
+
+Boughs of Paradise
+
+Night of Living Magic
+
+Perfect's Scout
+
+Emry, Gift Giver
+
+Hit the Flanks
+
+Giada, Nascent Seraph
+
+Souldrifter
+
+Oracle's Rebuff
+
+Seasoned Inspector
+
+Thraben Converter
+
+Siege Casket
+
+Tocasia's Bauble
+
+Ral's Prodigy
+
+Demonic Elemental Blast
+
+Drain Essence
+
+Carrion Broker
+
+Iterate
+
+Adrenaline Hellkite
+
+Storm-Kiln Aspirant
+
+Valgavoth's Harbinger
+
+Second Sun's Acolyte
+
+Mechan Soulkeeper
+
+Tourach's Bargain
+
+Unhallowed Exchange
+
+Abyssal Ledger
+
+Shivan Channeler
+
+Mulch Channeler
+
+Entropy Alignment
+
+Divine Return
+
+Wilderness Reflection
+
+Loam Familiar
+
+Dream Fragment
+
+Cosmic Repurposer
+
+Deathdrinker Oni
+
+Adrift Archive
+
+Refined Elemental Blast
+
+Timely Intervention
+
+Bauble Salvager
+
+Conjurer's Trinket
+
+Veto
+
+Elenda's Visionary
+
+Squire of the Realm
+
+Cottorus, Hundred-Handed
+
+Memnarch, Spark Hunter
+
+Araithia Shokta, Sleeper Agent
+
+Memnarch's Soul Trap
+
+Sapling of Wrenn
+
+The Mightstone
+
+The Weakstone
+
+Ennor, Garenbrig Exile
+
+Questing Beast's Head
+
+Baral, Consulate Captain
+
+Rakshasa's Will
+
+Unravelling Secrets
+
+Dusk Legion Defect
+
+Cleansing Ward
+
+Glimmer of Hope
+
+Stairway Into the Abyss
+
+Onakke Chainsmith
+
+Xathrid, Shandalar's Bane
+
+Diamondstorm
+rules_text: Tap all creatures you don't control. Creatures you control get +1/+1 and gain vigilance until end of turn.
+Miracle {1}{W} [i](You may cast this card for its miracle cost when you draw it if it's the first card you drew this turn.)[/i] => Tap all creatures you don't control. Creatures you control get +1/+1 and gain vigilance until end of turn.
+Miracle {1}{W} [i](You may cast that card for its miracle cost when you draw it if it's the first card you drew this turn.)[/i]
+
+Roaming Continent
+
+Awakened Biblioplex
+
+Lingering Devastation
+
+Box Jellyfish
+
+Ashling's Inferno
+
+Collective Conflagration
+
+Colossal Embermaw
+
+Prison Matrix
+
+Okuana, Kami Engine
+
+Protecting Licid
+
+Faithful Brutalization
+
+Divine Elemental Blast
+
+Targeted Plague
+
+Returned Maskcarver
+
+The Faller, At the End Of Time
+
+The Faller's Plunge
+
+Spawn of The All Consuming
+
+Grave Sower
+
+Germinating Mycosynth
+
+Chrome Host Entomber
+
+Transcendent Emeritus
+
+Psionics Engineer
+
+Esper Opperative
+
+Dryad of the Cycle
+
+Nyx Presence
+
+Nurturing Elemental Blast
+
+Hamundar Haymaker
+
+Subtle Silencing
+
+Irridescent Omenpath
+
+Ecological Niche
+
+Force of Devestation
+
+Conflux Anima
+
+Kalonian Gargantua
+
+Kami of Endless Potential
+
+Oasis Channeler
+
+Reconstruction Crew
+
+Elite Shieldmage
+
+Harvest Drake
+
+Overgrown Undead
+
+Shade of Omens
+
+Emrakul's Boon
+
+Electrostatic Accumulator
+
+Forestback Troll
+
+Glimmer of Salvation
+
+Saheeli's Messenger
+
+Seething Cellarspawn
+
+Hauntwoods Harbinger
+
+Ashfall Regent
+
+Rotten Insight
+
+Born Anew
+
+Plasma Core
+
+Insatiable Managorger
+
+Kruphix's Temple
+
+Thromok's Spawn
+
+Static Manipulator
+rules_text: When you cast this spell, copy it if it's not the first spell you've cast this turn.
+{T}: The next instant or sorcery spell you cast this turn has storm. [i](When you cast this spell, copy it for each spell cast before it this turn. Copies become tokens.)[/i] => Offspring {3}{UR} [i](You may pay an additional {3}{UR} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)[/i]
+{T}: The next instant or sorcery spell you cast this turn has storm. [i](When you cast this spell, copy it for each spell cast before it this turn. Copies become tokens.)[/i]
+
+Angelic Upheaval
+
+Emperor's Vanguard
+
+Riddler Returned
+
+Veilweaver
+
+Imperial Sunderer
+
+Misthollow Geist
+
+Keldon Crusader
+
+Roilreaper
+
+Lumbering Landslide
+
+Mental Intrusion
+rules_text: Target opponent reveals their hand, you choose a nonland card from it. That player discards that card, then that player may scry 1. => Target player reveals their hand, you choose a nonland card from it. That player discards that card, then that player may scry 1.
+
+Giant Ladybug
+
+Bringer of Decay
+
+Second Sun's Coming
+
+Curse of Wandering
+
+Aetherstorm
+
+Conflagrant Emergence
+
+Flame Tempest
+
+War of the Spark
+
+Dross Gazestealer
+
+Hydroa
+
+Glen Elendra Ambush
+
+Cataclysmic Impact
+
+Dreadhorde Archon
+
+Insanity Chronicler
+
+Hidetsugu, World Burner
+
+Mizzix, Storm Sculptor
+
+Thread of Fate
+
+Spindle of Klothys
+
+Axe of Mogis
+
+Scythe of Karametra
+
+Mask of Phenax
+
+Scroll of Ephara
+
+Cloak of Kruphix
+
+Bolt of Keranos
+
+Shield of Iroas
+
+Bowl of Pharika
+
+Staff of Athreos
+
+Unrestricted Growth
+
+The Eludha
+rules_text: Companion — Your deck has at least three human creatures and at least three nonhuman creatures.
+Creature cards in your hand have mutate, and can be mutated onto human and nonhuman creatures you control. The mutate cost is equal to its mana cost.
+Whenever a creature you control mutates, put a +1/+1 counter on it. => Companion — Your deck has at least two human creatures and at least two nonhuman creatures.
+Creature cards in your hand have mutate, and can be mutated onto human and nonhuman creatures you control. The mutate cost is equal to its mana cost.
+Whenever a creature you control mutates, put a +1/+1 counter on it.
+
+Blood Transfusion
+
+Mishra, Butcher of Kroog
+
+War Foundry
+
+Shooting Star
+
+Grounded Ornithopter
+
+Divine Nectar
+
+Electrifying Encore
+
+Planar Slip
+
+Kodama's Expertise
+
+Elbrus, Blade of Withengar
+
+Veyran's Expertise
+
+Realmbreaker, Herald of Phyresis
+
+Villainous Tutor
+
+Cling to Light
+
+Viziers Companion
+
+Adeline's Expertise
+
+Dissonant Orb
+
+The Firemind's Ego
+
+Hand of Eternity
+
+Thran Powerstone
+
+Rend
+
+Shattered Sphinx
+
+Salt Pillar
+
+Weatherlight, Legacy Weapon
+
+Frozen Mind
+
+Animated Lightning
+
+Mirrored Depths
+
+Visions of Fire
+
+Astelli Reanimator
+
+Infernal Pact
+
+Mass Production
+
+Turn to Ash
+
+Archetype of Immortality
+
+Progenitor Moth
+
+Ancient Huntmaster
+
+The Reaper, Wicker Liege
+
+Jukai Harmonist
+
+Emrakul's Binding
+
+Tibalt, Cruel Sadist
+
+Narset, Ojutai's Faithful
+
+Xenagos, Violent Hedonist
+
+Marit Lage, Awoken
+
+Detective's Study
+
+Forged by Fate
+
+Jeskai Rekindling
+
+Tibalt Causes a Doomskar
+
+Xenagos's Godly Ascension
+
+The Rise of Cacophony
+
+Ashiok, Dream Seeker
+
+Treasure
+
+Construct
+
+Construct
+
+Phyrexian Germ
+
+Illusion
+
+Elf
+
+Clue
+
+Vampire Soldier
+
+Nicol Bolas, Planeswalker
+
+Human
+
+Food
+
+Devil
+
+Blood
+
+Satyr
+
+Stonecoil Serpent
+pt: 1/1 => 0/0
+
+Elemental
+
+Snake
+
+Phyrexia's Coil
+
+One With Everything
+
+Calix, Fate-Sworn
+rules_text: When Calix or another enchantment you control enters, you draw a card and gain a life.
+Whenever another enchantment you control leaves the battlefield, you may exile Calix then return him to the battlefield transformed under his owner's control. => When Calix or another enchantment you control enters, you draw a card and gain 1 life.
+Whenever another enchantment you control leaves the battlefield, you may exile Calix then return him to the battlefield transformed under his owner's control.
+pt: 1/2 => 2/2
+
+
+VERSION 30 CHANGELOG
 ====================
 
 Nyxbloom Sapling added.
